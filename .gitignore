@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+inbox/
+private/
+.DS_Store
+node_modules/
+*.log
+.env
+*.local
